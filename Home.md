@@ -23,3 +23,13 @@ En god metode til at tage noter er at gennemgå hvad de betyder evt. med nogle g
 En god ide er at benytte Cornell Metoden, her opdeler man sine noter i sketioner, som indeholder spørgsmål, de direkte noter samt en opsummering af undervisningen.
 
 Der er fordele og ulemper ved at skrive på papir frem for computer. Generalt er det hurtigere at skrive på computer end på papir, men det er nemmere at lave visuelle dele til sine noter på papir. Dette kan fx. være at lave et mindmap til at uddybe sine noter, dette giver både en "fact format" samt en visuel opsætning, som kan gøre det nemmere at forstå sine noter.
+
+## Step 3
+
+Lær at læse ordenligt.
+Det er ikke altid muligt at få læst alt som læreren vi have, det er derfor en god ide at overveje hvad der er vigtigst for faget, og starte der.
+Hold øje med hvad der bliver gennemgået i timerne, og sammenlign med hvad der står i bøgerne, for at danne en overblik over hvad der nok kommer til at være i eksammen/tests.
+
+Stil spørgsmål mens du læser. Dette er en vigtig del af at lære, også under læsning.
+
+Gennemgå hvad hvad du lige har læst, tag tiden til at overveje om du forstod det samt hvilke emner der blev gennemgået.
