@@ -33,3 +33,24 @@ Hold øje med hvad der bliver gennemgået i timerne, og sammenlign med hvad der 
 Stil spørgsmål mens du læser. Dette er en vigtig del af at lære, også under læsning.
 
 Gennemgå hvad hvad du lige har læst, tag tiden til at overveje om du forstod det samt hvilke emner der blev gennemgået.
+
+## Step 4
+
+Planlægning er vigtigt.
+For at optimere sin tid, kan det være godt at planlægge uge for uge eller dag for dag (de kan også kombineres)
+Det er godt at få lagt en kalender for ugen, der indeholder alle de timer man forventer at bruge i skole, samt alle andre fastlagte ting. (Arbejde, fødselsdage osv) Det giver et godt overblik over hvor meget tid man har.
+
+Derudover kan det være en god ide at lægge en plan for dagen, fx. med en "todo liste". Men vær realistisk, der er ikke nogle der kan nå at få lavet 800 ting på en dag. Det er bedst at holde mængden af opgaver lave. Det er også en god ide at estimere hvor langt tid en opgave tager.
+
+## Step 5
+
+Find et godt sted at studere, hvor der ikke er for meget støj.
+Det kan være svært at få lavet noget, når der er meget støj eller der sker meget. Så det er vigtigt at finde et sted hvor man komfortabelt kan studere.
+
+Musik kan være en god ide, men det er meget individuelt om det distrahere eller hjælper.
+Der er mange forskellige typer musik man kan høre mens man studere, evt. kan man sætte noget "white-noise" på.
+Hvis man ikke kan koncentrere sig med musik, er der mange andre ting man kan høre for at hjælpe med koncentrationen, det kan fx være: En regnvejrsdag, en pejs, lyd fra en cafe. Der er **mange** muligheder, så prøv at finde det der virker bedst.
+
+Sæt telefonen på lydløs. Hvis man har planlagt at studere i 2-3 timer, kan man hurtigt få spildt en del af den tid, på at besvare beskeder på telefonen, lige en hurtig tur på facebook eller få tjekket sine mails. Det er derfor en godt at lægge sine elektroniske ting fra sig, så man ikke få forstyrret sig selv.
+
+## Step 6
