@@ -1,12 +1,9 @@
-Welcome to the Studieteknik wiki!
-
-
 ## Step 1
 
-Gå op i sundhed, få sovet nok og vær forberet til undervisningen.
-Det er vigtigt at være veludvilet og frist til undervisningen.
+Gå op i sundhed, få sovet nok og vær forberedt til undervisningen.
+Det er vigtigt at være veludhvilet og frist til undervisningen.
 
-En god elev har altid forberet dagen inden den er startet, pakket sin taske med bøger, en opladt computer og notesblok til undervisningen, dagen før.
+En god elev har altid forberedt dagen inden den er startet, pakket sin taske med bøger, en opladt computer og notesblok til undervisningen, dagen før.
 
 Gå op i undervisningen, det er nemmere at følge med, hvis man tager initiativ til undervisningen, sætter sig op foran og aktivt følger med.
 
@@ -20,9 +17,9 @@ Men undgå at skrive ned ord for ord, hvad der bliver præsenteret.
 Der er flere metoder til at tage noget, både note struktur samt mere visuelle metoder til noter.
 En god metode til at tage noter er at gennemgå hvad de betyder evt. med nogle gode eksempler man selv kan komme op på. På den måde kan man selv forstå hvad man har skrevet.
 
-En god ide er at benytte Cornell Metoden, her opdeler man sine noter i sketioner, som indeholder spørgsmål, de direkte noter samt en opsummering af undervisningen.
+En god ide er at benytte Cornell Metoden, her opdeler man sine noter i sektioner, som indeholder spørgsmål, de direkte noter samt en opsummering af undervisningen.
 
-Der er fordele og ulemper ved at skrive på papir frem for computer. Generalt er det hurtigere at skrive på computer end på papir, men det er nemmere at lave visuelle dele til sine noter på papir. Dette kan fx. være at lave et mindmap til at uddybe sine noter, dette giver både en "fact format" samt en visuel opsætning, som kan gøre det nemmere at forstå sine noter.
+Der er fordele og ulemper ved at skrive på papir frem for computer. Generelt er det hurtigere at skrive på computer end på papir, men det er nemmere at lave visuelle dele til sine noter på papir. Dette kan fx. være at lave et mindmap til at uddybe sine noter, dette giver både en "fact format" samt en visuel opsætning, som kan gøre det nemmere at forstå sine noter.
 
 ## Step 3
 
@@ -54,3 +51,13 @@ Hvis man ikke kan koncentrere sig med musik, er der mange andre ting man kan hø
 Sæt telefonen på lydløs. Hvis man har planlagt at studere i 2-3 timer, kan man hurtigt få spildt en del af den tid, på at besvare beskeder på telefonen, lige en hurtig tur på facebook eller få tjekket sine mails. Det er derfor en godt at lægge sine elektroniske ting fra sig, så man ikke få forstyrret sig selv.
 
 ## Step 6
+
+Hav god orden i dine filer. Det er en vigtig del af at kunne fungere i skole såvel som på et arbejde, det er vigtigt at kunne hurtigt og effektivt finde de filer man skal bruge, når man skal bruge dem.
+
+En rigtig god ide er at skrive sine tanker ned, så man ikke skal gå og huske en masse ting.
+
+Hav styr på hvilke opgaver der skal laves! Der er lavet mange applikationer til det, såsom Trello, Google Tasks osv.
+Mange af disse applikationer er gratis, og giver mulighed for at invitere andre til opgaverne.
+På min arbejdsplads bruger vi Clickup, for nemt at kunne holde styr på hvem laver hvad og hvornår det skal være færdigt. Clickup gør det også nemt at give en opgave til en kollega hvis der er noget der pludselig dukker op, eller man har opgaver man ikke kan nå af få lavet inden man tager på ferie.
+
+## Step 7
