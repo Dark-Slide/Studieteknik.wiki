@@ -78,3 +78,16 @@ Når det kommer til matematik, coding osv. er det klart bedst at forstå frem fo
 Skriv code / løs matematik. At kikke på nogle andre gøre det lære man ikke noget af, man skal selv lave det, hvad end det er regnestykker eller skrive noget code.
 
 ## Step 9
+
+Skriv bedre essays.
+Til at starte med er det en god ide at skrive alt ned som man kan komme på omkring emnet, der behøver ikke være nogen struktur i det, bare få tankerne ned på papir.
+
+Find ud af hvad det er dit essay/aflevering skal omhandle. Det er en vigtig del af processen at have en klar forståelse af hvad du vil skrive om, det kan være med en liste over hvilke emner der skal dækkes eller spørgsmål som skal besvares.
+
+Undersøg med omtanke.
+Når det kommer til at undersøge et emne(eller emner) er det vigtigt at vide hvad man gerne vil vide, så man ikke spilder en masse tid på at læse irrelevant information. Det kan være en god ide at skimme i første omgang, skrive relevante ting samt deres kilder ned. Kryds derefter det du har skrevet ned, med det der skal dækkes i opgaven.
+
+Vær klar på at det første udkast er noget møg, det kan altid ændres.
+Når det kommer til at rette, gør det med omtanke. Man må ikke bliver for bundet til det man har skrevet, det er vigtigt at det bliver slettet eller ændret, hvis det ikke kan bruges. Ligegyldigt om det har taget 5 minutter at skrive den del eller 2 timer at skrive den sektion.
+
+## Step 10
