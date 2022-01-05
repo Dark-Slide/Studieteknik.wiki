@@ -61,3 +61,20 @@ Mange af disse applikationer er gratis, og giver mulighed for at invitere andre 
 På min arbejdsplads bruger vi Clickup, for nemt at kunne holde styr på hvem laver hvad og hvornår det skal være færdigt. Clickup gør det også nemt at give en opgave til en kollega hvis der er noget der pludselig dukker op, eller man har opgaver man ikke kan nå af få lavet inden man tager på ferie.
 
 ## Step 7
+
+Undgå overspringshandlinger.
+
+Personligt kommer jeg ofte til at udskyde et projekt eller lektier, fordi jeg lige skal tjekke om der er noget sjovt på 9gag eller Reddit. Men hvis man tager fat i problemet når det sker, og lukker appen/websitet når man være i gang med noget produktivt, så finder man ud af at der er massere af tid til de ting, når man er færdig med den opgave.
+
+Personligt finder jeg ikke smerte effektivt.
+
+## Step 8
+
+Forbered dine studier. I nogle tilfælde vil der være en overordnet guide til hvad det forventes du skal kunne. Tests, quizes og eksamener vil være  mere eller mindre kopier af dette. Alternativt er det en god ide at gennemgå hvad du tror der er mest vigtigt for faget, og gå derfra.
+
+Der er programmer som **Anki** som hjælper med at huske det du har lært. Det er lidt som en quiz, man selv laver.
+
+Når det kommer til matematik, coding osv. er det klart bedst at forstå frem for at huske. Det hjælper ikke noget at kunne replikere et stykke code hvis man ikke forstå hvordan og hvorfor det virker.
+Skriv code / løs matematik. At kikke på nogle andre gøre det lære man ikke noget af, man skal selv lave det, hvad end det er regnestykker eller skrive noget code.
+
+## Step 9
