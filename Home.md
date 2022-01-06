@@ -91,3 +91,8 @@ Vær klar på at det første udkast er noget møg, det kan altid ændres.
 Når det kommer til at rette, gør det med omtanke. Man må ikke bliver for bundet til det man har skrevet, det er vigtigt at det bliver slettet eller ændret, hvis det ikke kan bruges. Ligegyldigt om det har taget 5 minutter at skrive den del eller 2 timer at skrive den sektion.
 
 ## Step 10
+
+Gruppe projekter. Det er vigtigt at få lagt en plan så tidligt som muligt. Få opdelt arbejdet, helst sådan så alle laver den del de selv syntes de er stærkest i. Brug værktøjer, såsom Trello til at få opdelt opgaverne i mindre stykker, så har alle styr på hvor langt de forskellige opgaver er kommet. Det er også en god ide at have en specifik person der gennemgår alt materialet når det er lavet, inden det bliver sammensat. På den måde undgår man fejl og mangler.
+
+Kommunikation er vigtigt, så få opsat en god kommunikations løsning fra starten. Dette kan være Discord, Slack, Messenger osv.
+Google Docs er også et godt værktøj, da man kan dele sine dokumenter med andre, og på den måde vil man nemt kunne se hvad de andre har lavet og evt. trække inspiration derfra. Det er på den måde også nemmere at lave tingene sammen, da man kan være flere på det samme dokument samtidig.
